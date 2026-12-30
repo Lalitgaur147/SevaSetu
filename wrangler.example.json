@@ -1,0 +1,25 @@
+{
+  "name": "sevasetu-demo",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-01-15",
+  "workers_dev": true,
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "REPLACE_WITH_OWN_D1_ID",
+      "database_name": "sevasetu-demo-db"
+    }
+  ],
+  "vars": {
+    "IDENTITY_MODE": "firebase",
+    "FIREBASE_PROJECT_ID": "YOUR_FIREBASE_PROJECT_ID",
+    "FIREBASE_WEB_CONFIG": "{\"apiKey\":\"YOUR_WEB_API_KEY\",\"authDomain\":\"YOUR_AUTH_DOMAIN\",\"projectId\":\"YOUR_FIREBASE_PROJECT_ID\",\"appId\":\"YOUR_APP_ID\",\"google\":false}",
+    "OWNER_EMAIL": "YOUR_VERIFIED_OWNER_EMAIL",
+    "SITE_ORIGIN": "https://YOUR_WORKER.workers.dev/"
+  }
+}

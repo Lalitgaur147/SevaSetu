@@ -1,0 +1,13 @@
+{
+  "name": "sevasetu-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p worker && npx --yes esbuild@0.28.2 firebase-client.js --bundle --minify --format=esm --platform=browser --outfile=worker/firebase-client.bundle.js && node assemble.mjs",
+    "test": "node firebase-token.test.mjs && node test.mjs"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1",
+    "jose": "^6.3.1"
+  }
+}

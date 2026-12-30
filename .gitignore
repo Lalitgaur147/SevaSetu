@@ -1,0 +1,9 @@
+node_modules/
+worker/
+.wrangler/
+.private/
+.env*
+.dev.vars*
+wrangler.json
+*.sqlite*
+*.pem
